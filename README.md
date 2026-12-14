@@ -25,8 +25,12 @@
 <table align="center" border="0">
   <tr border="0">
     <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=unknownguy49&show_icons=true&theme=aura&border_color=6E56CF&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+    </td>
+    <td width="50%" align="center">
       <img src="https://github-readme-streak-stats.herokuapp.com?user=unknownguy49&theme=aura&hide_border=true&background=0D1117&stroke=6E56CF&ring=6E56CF&fire=DD6387&currStreakLabel=DD6387" alt="GitHub Streak" />
     </td>
+  </tr>
 </table>
 
 <br>
