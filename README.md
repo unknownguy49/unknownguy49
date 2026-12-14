@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/dibyadyuti-dutta">
-    <img src="https://img.shields.io/badge/-LINKEDIN-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white&link=linkedin.com/in/dibyadyuti-dutta" />
+    <img src="https://img.shields.io/badge/-LINKEDIN-0A66C2?style=for-the-badge&logo=LinkedIn&logoColor=white&link=linkedin.com/in/dibyadyuti-dutta" />
   </a>
   <a href="mailto:dibyadyutidutta49@gmail.com">
     <img src="https://img.shields.io/badge/-GMAIL-c14438?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:dibyadyutidutta49@gmail.com" />
@@ -42,31 +42,31 @@
   <table>
     <tr>
       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=java" alt="Java" width="48" height="48" />
         <br>Java
       </td>
       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=python" alt="Python" width="48" height="48" />
         <br>Python
       </td>
       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="48" height="48" />
         <br>JavaScript
       </td>
       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="48" height="48" />
         <br>C/C++
       </td>
       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="48" height="48" />
         <br>SQL
       </td>
+    </tr>
+    <tr>
       <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="48" height="48" />
         <br>GitHub
       </td>
-    </tr>
-    <tr>
       <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
         <br>HTML
@@ -83,6 +83,8 @@
         <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" />
         <br>Figma
       </td>
+    </tr>
+    <tr>
       <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" />
         <br>Vercel
@@ -91,8 +93,6 @@
         <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VSCode" />
         <br>VSCode
       </td>
-    </tr>
-    <tr>
       <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=next" width="48" height="48" alt="Next JS" />
         <br>Next.JS
@@ -102,11 +102,13 @@
         <br>Firebase
       </td>
       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" width="48" height="48" alt="TypeScript" />
+        <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
         <br>TypeScript
       </td>
+    </tr>
+    <tr>
       <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" width="48" height="48" alt="React" />
+        <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
         <br>React.JS
       </td>
       <td align="center" width="96">
@@ -116,6 +118,14 @@
       <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" />
         <br>Tailwind
+      </td>
+      <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=mongo" width="48" height="48" alt="MongoDB" />
+        <br>MongoDB
+      </td>
+      <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring and Spring Boot" />
+        <br>SpringBoot
       </td>
     </tr>
   </table>
@@ -137,7 +147,7 @@
         <td width="50%" align="right">
           <h3 style="margin-bottom:10px">CSI Chapter VIT-AP</h3>
           <p><em>Development Team Member</em></p>
-          <p>Oct 2024 - Present</p>
+          <p>Oct 2024 - Oct 2025</p>
         </td>
         <td width="15%" align="center">
           <img src="assets/csi.png" max-width="80" max-height="80">
@@ -154,7 +164,7 @@
         <td width="50%" align="right">
           <h3 style="margin-bottom:10px">ACM Student Chapter<br>VIT-AP</h3>
           <p><em>Project and Research Team Lead</em></p>
-          <p>Sept 2025 - Present</p>
+          <p>Sept 2025 - May 2026</p>
         </td>
         <td width="15%" align="center">
           <img src="assets/acm.png" max-width="60" max-height="60">
@@ -171,7 +181,7 @@
         <td width="50%" align="right">
           <h3 style="margin-bottom:10px">Null Chapter VIT-AP</h3>
           <p><em>Technical Team Member</em></p>
-          <p>Aug 2025 - Present</p>
+          <p>Aug 2025 - May 2026</p>
         </td>
         <td width="15%" align="center">
           <img src="assets/null.png" max-width="60" max-height="60">
@@ -214,6 +224,23 @@
             <li>Connected with industry experts for webinars</li>
             <li>Arranged knowledge-sharing sessions</li>
             <li>Built professional network with industry leaders</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td width="50%" align="right">
+          <h3 style="margin-bottom:10px">Torque Gaming Club VIT-AP</h3>
+          <p><em>Documentation Coordinator</em></p>
+          <p>Aug 2024 - Jul 2025</p>
+        </td>
+        <td width="15%" align="center">
+          <img src="assets/tgc.png" max-width="60" max-height="60">
+        </td>
+        <td width="40%" align="left">
+          <ul>
+            <li>Drafted event reports and club proposals</li>
+            <li>Maintained records of tournaments and meetings</li>
+            <li>Organized official guidelines and documentation</li>
           </ul>
         </td>
       </tr>
@@ -410,11 +437,14 @@
         <a href="#">
           <img src="https://img.shields.io/badge/OCI_Foundations_Associate-Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI Foundations Associate"/>
         </a>
+        <a href="#">
+          <img src="https://img.shields.io/badge/Copilot-GitHub-333333?style=for-the-badge&logo=github" alt="GitHub Copilot"/>
+        </a>
 </div>
 
 <br>
 
-<div align="center">
+<!-- <div align="center">
   <h2>
     <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30px" height="30px">
     <span style="color: #0A66C2; border-bottom: 2px solid #DD6387; padding-bottom: 6px;">GitHub Analytics</span>
@@ -423,7 +453,7 @@
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=unknownguy49&bg_color=0D1117&color=6E56CF&line=DD6387&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph">
-</div>
+</div> -->
 
 <br>
 
